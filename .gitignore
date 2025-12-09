@@ -1,0 +1,27 @@
+# === Build artifacts (C / GCC) ===
+*.o
+*.out
+*.exe        # 혹시 Windows 빌드 시 생성될 수 있으므로 포함
+*.a
+*.so
+
+# === Temporary / editor files ===
+*~
+*.swp
+*.swo
+*.tmp
+
+# === VS Code settings ===
+.vscode/
+*.code-workspace
+
+# === Logs ===
+*.log
+
+# === Core dumps ===
+core
+core.*
+
+# === (Optional) Windows system files (WSL에서 드물지만 대비) ===
+Thumbs.db
+desktop.ini
